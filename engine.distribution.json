@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "remoteUrl": "https://raw.githubusercontent.com/MetaInFLow/praxis-engine/main/engine.distribution.json",
+  "note": "默认优先从 remoteUrl 拉取最新版本索引，离线或不可达时回退下方内嵌版本。由 scripts/publish-engine-release.mjs 维护。",
+  "channels": {
+    "darwin-arm64": {
+      "version": "0.5.2",
+      "url": "https://github.com/MetaInFLow/praxis-engine/releases/download/engine-0.5.2/praxis-engine-0.5.2-darwin-arm64.zip",
+      "archiveName": "praxis-engine-0.5.2-darwin-arm64.zip",
+      "sha256": "0652cce794124fc426ef0ec29b3ce72901c35f8abfbca98a28dd25946dddebeb",
+      "size": 389081283,
+      "unpackedBytes": 1104735059,
+      "license": "AGPL-3.0",
+      "source": "python-build-standalone 3.12.16 + PyPI wheels (openviking==0.5.2)",
+      "pythonRelativePath": "python/bin/python3"
+    },
+    "win32-x64": {
+      "version": "0.5.2",
+      "url": "https://github.com/MetaInFLow/praxis-engine/releases/download/engine-0.5.2/praxis-engine-0.5.2-win32-x64.zip",
+      "archiveName": "praxis-engine-0.5.2-win32-x64.zip",
+      "sha256": "2386a9b22279dca886e2da9f2bcd638fbc6120f9d8dd476ca699bbe2bb7993dc",
+      "size": 257732990,
+      "unpackedBytes": 776434208,
+      "license": "AGPL-3.0",
+      "source": "python-build-standalone 3.12.14 + PyPI wheels (openviking==0.5.2)",
+      "pythonRelativePath": "python/python.exe"
+    }
+  }
+}
