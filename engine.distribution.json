@@ -7,6 +7,10 @@
       "version": "0.5.2",
       "url": "https://github.com/MetaInFLow/praxis-engine/releases/download/engine-0.5.2/praxis-engine-0.5.2-darwin-arm64.zip",
       "archiveName": "praxis-engine-0.5.2-darwin-arm64.zip",
+      "mirrorUrls": [
+        "https://gh-proxy.org/https://github.com/MetaInFLow/praxis-engine/releases/download/engine-0.5.2/praxis-engine-0.5.2-darwin-arm64.zip",
+        "https://gh-proxy.com/https://github.com/MetaInFLow/praxis-engine/releases/download/engine-0.5.2/praxis-engine-0.5.2-darwin-arm64.zip"
+      ],
       "sha256": "0652cce794124fc426ef0ec29b3ce72901c35f8abfbca98a28dd25946dddebeb",
       "size": 389081283,
       "unpackedBytes": 1104735059,
@@ -18,6 +22,10 @@
       "version": "0.5.2",
       "url": "https://github.com/MetaInFLow/praxis-engine/releases/download/engine-0.5.2/praxis-engine-0.5.2-win32-x64.zip",
       "archiveName": "praxis-engine-0.5.2-win32-x64.zip",
+      "mirrorUrls": [
+        "https://gh-proxy.org/https://github.com/MetaInFLow/praxis-engine/releases/download/engine-0.5.2/praxis-engine-0.5.2-win32-x64.zip",
+        "https://gh-proxy.com/https://github.com/MetaInFLow/praxis-engine/releases/download/engine-0.5.2/praxis-engine-0.5.2-win32-x64.zip"
+      ],
       "sha256": "2386a9b22279dca886e2da9f2bcd638fbc6120f9d8dd476ca699bbe2bb7993dc",
       "size": 257732990,
       "unpackedBytes": 776434208,
